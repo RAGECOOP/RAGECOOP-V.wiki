@@ -1,0 +1,1 @@
+[Download latest release](https://github.com/RAGECOOP/RAGECOOP-V/releases), remove old version of the mod. Extract the zip and put `RageCoop` in `Grand Theft Auto V/Scripts`.
