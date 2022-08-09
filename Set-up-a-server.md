@@ -4,7 +4,7 @@
 3. Simply click RageCoop.Server.exe, now your server is running and ``Settings.xml`` will be generated.
 
 ## Linux
-1. Go to the [release page](https://github.com/RAGECOOP/RAGECOOP-V/releases) and download RageCoop.Server-linux-x64.zip
+1. Go to the [release page](https://github.com/RAGECOOP/RAGECOOP-V/releases/nightly) and download RageCoop.Server-linux-x64.zip
 2. Run the following commands:
 ```
 cd [the_directory_you_downloaded_ragecoop]
