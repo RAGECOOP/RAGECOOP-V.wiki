@@ -21,7 +21,7 @@ All server seetings are stored in `Settings.xml` located at the working director
 
 ## VLAN
 RAGECOOP comes with built-in ZeroTier intergration, allowing you to host a public server at your home without complex setup.
-To use it, first [download and install ZeroTier](https://www.zerotier.com/) for your server, then set `UseZeroTier` and `AnnounceSelf` to true, then start your server. Now you'll be able to connect to your server from the server list.
+To use it, first [download and install ZeroTier](https://www.zerotier.com/) for your server and client PC, set `UseZeroTier` and `AnnounceSelf` to true in server settings, then start your server. Now you'll be able to connect to your server from the server list.
 Optionally, you can change `ZeroTierNetworkID` to use a different network.
 
 ## P2P connection
