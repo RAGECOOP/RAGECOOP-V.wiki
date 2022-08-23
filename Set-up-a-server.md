@@ -17,9 +17,9 @@ chmod +x RageCoop.Server
 ./RageCoop.Server
 ```
 3. Now your server is running and ``Settings.xml`` will be generated, every time you want to run it just type ``./RageCoop.Server`` again in terminal
-
+4. Firewall configuration may differ on different distro. Well... if you're using linux, you probaly don't need to be told what to do
 ## Port fowarding
-Nomally, you can't just run a server at your home, since your computer is behind a [NAT firewall](https://letmegooglethat.com/?q=nat+firewall), which will randomly assign you a port or block all incoming connections. You'll need to [forward a port](https://letmegooglethat.com/?q=port+forward) to make your server reachable for others. Contact you ISP or use VLAN software(see below) if you're unable to do that. 
+Nomally, you can't just run a server at your home, since your computer is behind a [NAT firewall](https://letmegooglethat.com/?q=nat+firewall), which will randomly assign you a port or block all incoming connections. You'll need to [forward a port](https://letmegooglethat.com/?q=port+forward) to make your server reachable to others. Contact you ISP or use VLAN software(see below) if you're unable to do that. 
 
 
 # Configuring the server
