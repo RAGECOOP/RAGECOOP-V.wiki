@@ -8,11 +8,11 @@ netsh advfirewall firewall add rule name="RageCoop.Server" dir=in action=allow p
 ```
 
 ## Linux
-1. Go to the [release page](https://github.com/RAGECOOP/RAGECOOP-V/releases/nightly) and download RageCoop.Server-linux-x64.zip
-2. Run the following commands:
+1. Go to the [release page](https://github.com/RAGECOOP/RAGECOOP-V/releases/nightly) and download RageCoop.Server-linux-[architecture].zip
+2. Run the following commands(change [architecture] to your os architecture, e.g. x64, arm):
 ```
 cd [the_directory_you_downloaded_ragecoop]
-unzip RageCoop.Server-linux-x64
+unzip RageCoop.Server-linux-[architecture]
 chmod +x RageCoop.Server
 ./RageCoop.Server
 ```
