@@ -1,1 +1,1 @@
-[Download latest release](https://github.com/RAGECOOP/RAGECOOP-V/releases), remove old version of the mod. Extract the zip and put `RageCoop` in `Grand Theft Auto V/Scripts`.
+[Download latest release](https://github.com/RAGECOOP/RAGECOOP-V/releases), extract the zip to somewhere outside your game directory and run RageCoop.Client.Installer.exe in the `RageCoop` folder.
