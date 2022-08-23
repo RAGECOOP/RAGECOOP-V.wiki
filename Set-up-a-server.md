@@ -2,6 +2,10 @@
 1. Go to the [release page](https://github.com/RAGECOOP/RAGECOOP-V/releases/nightly) and download RageCoop.Server-win-x64.zip.
 2. Extract the zip with whatever tool you desire.
 3. Simply click RageCoop.Server.exe, now your server is running and ``Settings.xml`` will be generated.
+4. Remeber to add a firewall exclusion so the connection is not blocked: (change 4499 to other number if you're using a different port)
+```
+netsh advfirewall firewall add rule name="RageCoop.Server" dir=in action=allow protocol=UDP localport=4499
+```
 
 ## Linux
 1. Go to the [release page](https://github.com/RAGECOOP/RAGECOOP-V/releases/nightly) and download RageCoop.Server-linux-x64.zip
@@ -14,6 +18,8 @@ chmod +x RageCoop.Server
 ```
 3. Now your server is running and ``Settings.xml`` will be generated, every time you want to run it just type ``./RageCoop.Server`` again in terminal
 
+## Port fowarding
+Nomally, you can't just run a server at your home, since your computer is behind a [NAT firewall](https://letmegooglethat.com/?q=nat+firewall), which will randomly assign you a port or block all incoming connections. You'll need to [forward a port](https://letmegooglethat.com/?q=port+forward) to make your server reachable for others. Contact you ISP or use VLAN software(see below) if you're unable to do that. 
 
 
 # Configuring the server
