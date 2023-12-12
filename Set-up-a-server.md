@@ -23,7 +23,7 @@ chmod +x RageCoop.Server
 Normally you can't just run a server at your home, since your computer is behind a [NAT firewall](https://letmegooglethat.com/?q=nat+firewall), which will randomly assign you a port or block all incoming connections. You'll need to [forward a port](https://letmegooglethat.com/?q=port+forward) to make your server reachable to others. Contact you ISP or use VLAN software(see below) if you're unable to do that. 
 
 # Configuring the server
-All server seetings are stored in `Settings.xml` located at the working directory, you can see all avalible options [here](https://docs.ragecoop.online/API/RageCoop.Server.Settings.html)
+All server seetings are stored in `Settings.xml` located at the working directory, you can see all avalible options [here](https://docs.ragecoop.com/API/RageCoop.Server.Settings.html)
 
 ## VLAN
 RAGECOOP comes with built-in ZeroTier intergration, allowing you to host a public server at your home without complex setup.
