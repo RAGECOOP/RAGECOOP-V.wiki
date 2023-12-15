@@ -32,7 +32,7 @@ To use it, first [download and install ZeroTier](https://www.zerotier.com/) for 
 ## P2P connection
 RAGECOOP supports P2P connection to an extent. You must enable VLAN functionality and set `UseP2P` to true for this to work.
 
-## Restrict access to server
+# Restricting access to server
 It's not possible to add a server password, although if you want to announce the server (AnnounceSelf) but want to restrict access, you can use the [Management resource](https://github.com/RAGECOOP/GTAV-RESOURCES/tree/main/Resources/RageCoop/RageCoop.Resources.Management#readme).
 
 - Download `RageCoop.Resources.Management.respkg` from https://github.com/RAGECOOP/GTAV-RESOURCES/releases/tag/nightly and put it in the folder `Resources\Packages`
